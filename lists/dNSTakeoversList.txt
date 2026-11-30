@@ -6,10 +6,10 @@
 ! Issues: https://github.com/hagezi/dns-blocklists/issues
 ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 29 Nov 2026 08:55 UTC
-! Version: 2026.1129.0855.23
+! Last modified: 29 Nov 2026 23:58 UTC
+! Version: 2026.1129.2358.33
 ! Syntax: AdBlock
-! Number of entries: 1941
+! Number of entries: 1940
 !
 ||dyn.addr.tools^
 ||changeip.co.uk^
@@ -197,9 +197,7 @@
 ||autoipset.com^
 ||autumnhillsapts.com^
 ||avandns.com^
-||avrupa-atakoy.com^
 ||avrupa-koru.com^
-||avrupaatakoy.com^
 ||awiki.org^
 ||ax.lt^
 ||b0b.org^
@@ -1379,6 +1377,7 @@
 ||now-dns.net^
 ||now-dns.org^
 ||nowddns.com^
+||ns01.biz^
 ||ns01.info^
 ||ns01.us^
 ||ns02.biz^
