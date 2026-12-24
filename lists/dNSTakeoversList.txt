@@ -6,8 +6,8 @@
 ! Issues: https://github.com/hagezi/dns-blocklists/issues
 ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 23 Dec 2026 03:15 UTC
-! Version: 2026.1223.0315.37
+! Last modified: 24 Dec 2026 08:02 UTC
+! Version: 2026.1224.0802.34
 ! Syntax: AdBlock
 ! Number of entries: 1890
 !
@@ -121,7 +121,6 @@
 ||688.org^
 ||6bc.us^
 ||7766.org^
-||77uam.com^
 ||7dns.org^
 ||8005566.com^
 ||8005566.net^
@@ -453,7 +452,6 @@
 ||dnsoray.cn^
 ||dnsoray.com^
 ||dnsoray.net^
-||dnspod.cn^
 ||dnsrd.com^
 ||dnsup.net^
 ||dnsupdate.info^
@@ -929,9 +927,11 @@
 ||indevs.in^
 ||inet2.org^
 ||inflict.us^
+||info.gf^
 ||info.tm^
 ||inkcat.net^
 ||innograph.com^
+||insidedns.com^
 ||instanthq.com^
 ||invitee.net^
 ||iok.la^
@@ -1354,6 +1354,7 @@
 ||ns01.us^
 ||ns02.biz^
 ||ns02.info^
+||ns02.us^
 ||ns1.name^
 ||ns2.name^
 ||ns3.name^
@@ -1497,7 +1498,6 @@
 ||readmyblog.org^
 ||rebatesrule.net^
 ||recruitment7.com^
-||recyclesolutionsllc.com^
 ||redirectme.net^
 ||redundantdns.com^
 ||remoteaccess.me^
