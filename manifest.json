@@ -5,7 +5,7 @@
       "entry_count": 7325,
       "etag": "\"5d1a7b3cce1edd7d61a089c70cec1778e3738be882b046e299594769d89b65d1\"",
       "last_changed_at": "2026-11-16T11:47:27Z",
-      "last_checked_at": "2026-12-27T10:32:30Z",
+      "last_checked_at": "2026-12-28T11:57:18Z",
       "last_status": "unchanged",
       "sha256": "6a5014de43a796b72fe3ed190b45fb4754a808361c5e59212a40f47d9ff1b86f",
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/data/adaway.org/hosts"
@@ -15,7 +15,7 @@
       "entry_count": 2030,
       "etag": "\"575bb1e8c00d226a7816257464e1c0801c7608c77378b7491e0d6a7a1819e4d1\"",
       "last_changed_at": "2026-11-13T00:58:13Z",
-      "last_checked_at": "2026-12-27T10:32:30Z",
+      "last_checked_at": "2026-12-28T11:57:18Z",
       "last_status": "unchanged",
       "sha256": "e683123f72130881d146f3407308aecc7181e7d3ee11623d58e6da49c1949ead",
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/data/add.2o7Net/hosts"
@@ -25,19 +25,19 @@
       "entry_count": 3569,
       "etag": "\"784417e4674d4fd0beb0af8850fab7bb26662299a9d3017907d962d95abb06ab\"",
       "last_changed_at": "2026-12-01T21:38:27Z",
-      "last_checked_at": "2026-12-27T10:32:30Z",
+      "last_checked_at": "2026-12-28T11:57:18Z",
       "last_status": "unchanged",
       "sha256": "79454fb7d8d00978d3b7dbc56002e73e6e84ad03e0079e16c31b987490a7744a",
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/data/yoyo.org/hosts"
     },
     "dNSTakeoversList.txt": {
-      "bytes": 30040,
-      "entry_count": 1892,
-      "etag": "\"196b1009dadc15ad4d8a8ca7ef72d1cd38fcd48e5b605b4c97302c9d8ed33787\"",
-      "last_changed_at": "2026-12-26T10:22:29Z",
-      "last_checked_at": "2026-12-27T10:32:30Z",
-      "last_status": "unchanged",
-      "sha256": "ecc29740da2d531cd159ba4679301ebe491e23260149aa5bb5e4d5de2552e571",
+      "bytes": 30072,
+      "entry_count": 1894,
+      "etag": "\"61b42b8187f773e1fe9d785f682bda88d00eb9b5c67e195f3a69df9469aa2461\"",
+      "last_changed_at": "2026-12-28T11:57:18Z",
+      "last_checked_at": "2026-12-28T11:57:18Z",
+      "last_status": "updated",
+      "sha256": "578fdd51d216dbb4a1cac464609532e86eb7f0db671bf52e6af138b5299cdb17",
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/dyndns.txt"
     },
     "gamblingOnly.txt": {
@@ -45,19 +45,19 @@
       "entry_count": 6770,
       "etag": "\"cf6828b38b4c9ac2cb1ffe53e046cdc2179249a348935e32f15e0562479fee65\"",
       "last_changed_at": "2026-12-27T10:32:30Z",
-      "last_checked_at": "2026-12-27T10:32:30Z",
-      "last_status": "updated",
+      "last_checked_at": "2026-12-28T11:57:18Z",
+      "last_status": "unchanged",
       "sha256": "bbb67229a764e04566adde6491589e13d5a191ee882a53da3e1543f8be4a4288",
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/gambling-only/hosts"
     },
     "iPProxiesList.txt": {
-      "bytes": 318997,
-      "entry_count": 15397,
-      "etag": "\"fe2b762cb8c01a752dc981eabcc49803ccc07e853728e12ed8392b000de16b77\"",
-      "last_changed_at": "2026-12-27T10:32:30Z",
-      "last_checked_at": "2026-12-27T10:32:30Z",
+      "bytes": 318532,
+      "entry_count": 15384,
+      "etag": "\"c42e77d9eb84a42d93843b0f61e1cd20d2b43548b9eb4dfde7a7a4c04e4bf081\"",
+      "last_changed_at": "2026-12-28T11:57:18Z",
+      "last_checked_at": "2026-12-28T11:57:18Z",
       "last_status": "updated",
-      "sha256": "c3a3ef53033ea52fa48092fca21d648eafc054e7c60da9d4af9ae09d7a973ac4",
+      "sha256": "b530864a5786a0fa8829f4c5d4932884510b6ef3be022a2cf44ce39d5a64cfac",
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/doh-vpn-proxy-bypass.txt"
     },
     "malwareAddRisk.txt": {
@@ -65,19 +65,19 @@
       "entry_count": 2189,
       "etag": "\"017265ef539060dcda414ab905a416f60d8cba8189498b37a08329120a84a1a3\"",
       "last_changed_at": "2026-11-13T00:58:13Z",
-      "last_checked_at": "2026-12-27T10:32:30Z",
+      "last_checked_at": "2026-12-28T11:57:18Z",
       "last_status": "unchanged",
       "sha256": "baedee79b7a3b9e1825080f4daf42a7d9dc37eda03a4381b332b7ef807129b0e",
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/data/add.Risk/hosts"
     },
     "piracyList.txt": {
-      "bytes": 1500748,
-      "entry_count": 65156,
-      "etag": "\"9f7f39e16c5f0e54a8b1fc81b56ead8177ed0e6d0f3ad3122a6761c5827847b0\"",
-      "last_changed_at": "2026-12-27T10:32:30Z",
-      "last_checked_at": "2026-12-27T10:32:30Z",
+      "bytes": 1502586,
+      "entry_count": 65231,
+      "etag": "\"bcb89e4bab51afbbd84a89522291402d2d66af1a3e7203c10e43b08dfd7ff627\"",
+      "last_changed_at": "2026-12-28T11:57:18Z",
+      "last_checked_at": "2026-12-28T11:57:18Z",
       "last_status": "updated",
-      "sha256": "ccc901ccbe4b0fe2ed6e956dbc07fd15b400c5e262254555220137df7b3d7cc7",
+      "sha256": "185eed05dd199acaad1a20c638fd6f43d9382f5230ace7c5d533a4908dd47088",
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/anti.piracy.txt"
     },
     "pornOnly.txt": {
@@ -85,8 +85,8 @@
       "entry_count": 76846,
       "etag": "\"a5f173e39ef3676c6316b0935c714fae18d2f0715317090a4496eb526e24a863\"",
       "last_changed_at": "2026-12-27T10:32:30Z",
-      "last_checked_at": "2026-12-27T10:32:30Z",
-      "last_status": "updated",
+      "last_checked_at": "2026-12-28T11:57:18Z",
+      "last_status": "unchanged",
       "sha256": "89de8c20c615b1e614c18e89c8eced940e8006142debcfc9d447bfcbd5a50b5c",
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/porn-only/hosts"
     },
@@ -95,7 +95,7 @@
       "entry_count": 57,
       "etag": "\"0c4642d693ab1369c13f886c7c6f085383968423fd94f01c95e1d7bf413e5bb6\"",
       "last_changed_at": "2026-11-13T00:58:13Z",
-      "last_checked_at": "2026-12-27T10:32:30Z",
+      "last_checked_at": "2026-12-28T11:57:18Z",
       "last_status": "unchanged",
       "sha256": "5e925892954443b0b0dcbfc26926d2f48e86034935887aad75a9aaaa0a8eeccc",
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/data/add.Spam/hosts"
@@ -105,8 +105,8 @@
       "entry_count": 2187,
       "etag": "\"8c59a51159ab5ce740a18fefb41b27c055e67d75f18c3c4b4fa4defa0738291e\"",
       "last_changed_at": "2026-12-27T10:32:30Z",
-      "last_checked_at": "2026-12-27T10:32:30Z",
-      "last_status": "updated",
+      "last_checked_at": "2026-12-28T11:57:18Z",
+      "last_status": "unchanged",
       "sha256": "acee72b48af69440071b3153587b0dd4484db6483343316f2db9e3fff2b09e13",
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/fakenews-only/hosts"
     },
@@ -115,8 +115,8 @@
       "entry_count": 52479,
       "etag": "\"adee0cf6293e3f0143cf7d709991f5f6133d91876b671e391cd180f401b7b955\"",
       "last_changed_at": "2026-12-27T10:32:30Z",
-      "last_checked_at": "2026-12-27T10:32:30Z",
-      "last_status": "updated",
+      "last_checked_at": "2026-12-28T11:57:18Z",
+      "last_status": "unchanged",
       "sha256": "6cf5bb0ea2ccc095a84fd86d977c7e0c8719e60179901881b7dba644900c830e",
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/data/KADhosts/hosts"
     },
@@ -125,8 +125,8 @@
       "entry_count": 3808,
       "etag": "\"4f84f7238bc5c854a5e400cade75df08023c6d85612aab4e3b54682708517991\"",
       "last_changed_at": "2026-12-27T10:32:30Z",
-      "last_checked_at": "2026-12-27T10:32:30Z",
-      "last_status": "updated",
+      "last_checked_at": "2026-12-28T11:57:18Z",
+      "last_status": "unchanged",
       "sha256": "8db4018c370bb6c812260c998c26fb500952cb4e0ddb3387b110bb9ef1054f27",
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/social-only/hosts"
     }
