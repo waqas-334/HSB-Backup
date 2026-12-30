@@ -7,10 +7,10 @@
 ! Issues: https://github.com/hagezi/dns-blocklists/issues
 ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 29 Dec 2026 08:02 UTC
-! Version: 2026.1229.0802.34
+! Last modified: 30 Dec 2026 08:03 UTC
+! Version: 2026.1230.0803.59
 ! Syntax: AdBlock
-! Number of entries: 15380
+! Number of entries: 15377
 !
 ||ss.0001.xyz^
 ||ns.00dani.me^
@@ -286,6 +286,7 @@
 ||adg.acrobyte.org^
 ||adguard.acrobyte.org^
 ||vpn-android.adbl0ck.com^
+||dns1.adblox.net^
 ||dns.adfreedns.org^
 ||dns.adguard.com^
 ||dns-family.adguard.com^
@@ -716,11 +717,6 @@
 ||dns4.bortus.io^
 ||doh.bortzmeyer.fr^
 ||cloudns.bosco.ovh^
-||sc.ienceislife.bostoncareercounselor.com^
-||mathisl.ife.bostoncareercounselor.com^
-||freedih.bostoncareercounselor.com^
-||login.bostoncareercounselor.com^
-||school.bostoncareercounselor.com^
 ||studystuff.bostoncareercounselor.com^
 ||pakupaku.bounceme.net^
 ||lenz.bouncers4rent.com^
@@ -4610,7 +4606,6 @@
 ||adgh-fj73eq29hrgf37278.peterge.de^
 ||adguard.peterge.de^
 ||dns.petqa.ru^
-||1.petros-m.ir^
 ||adguard.pggns.de^
 ||dns.pgnhatrang.com^
 ||adguard.phil74.fr^
@@ -5876,7 +5871,6 @@
 ||v22013121930515853.yourvserver.net^
 ||fei.youtop.top^
 ||dus.ysbs.uk^
-||doh.yspv.ru^
 ||op.yt47v.cfd^
 ||dns.ytpom.ru^
 ||dns2.ytpom.ru^
@@ -6093,6 +6087,7 @@
 ||3aa22b13965a8588910d26b8f12d6cf1dc10f0c3.com^
 ||3b5216f351080d69e9421f5b80e2260294e2f87f.com^
 ||3d7a187615fbbf3385d3a18a71d2bcc1.top^
+||3dcosas.xyz^
 ||3dns.eu^
 ||3dphototwitch.com^
 ||3e3c.org^
@@ -7432,7 +7427,6 @@
 ||bxvpn2.top^
 ||bxvpn5.top^
 ||byebyedpivpn.help^
-||byevpn.help^
 ||byewall.com^
 ||bypassable.com^
 ||bypassed.wtf^
@@ -9838,6 +9832,7 @@
 ||hidethis.fun^
 ||hidethisip.net^
 ||hidevpn.help^
+||hidevpn.info^
 ||hideway.eu^
 ||hideweb.org^
 ||hidexc.org^
@@ -10017,7 +10012,6 @@
 ||hotspotshield.com^
 ||hotspotvpn.com^
 ||hotstarproxy.com^
-||hotvpn.help^
 ||houwangjiasu.com^
 ||hoverfc.com^
 ||howdy.id^
@@ -10793,7 +10787,6 @@
 ||kuailanzvpn.com^
 ||kuailian.cc^
 ||kuailian.dev^
-||kuailian.im^
 ||kuailian.info^
 ||kuailian.io^
 ||kuailian.ooo^
@@ -10824,6 +10817,7 @@
 ||kuailianfast.com^
 ||kuailiangf.com^
 ||kuailiangw.cyou^
+||kuailianivpn.com^
 ||kuailianjiasu.com^
 ||kuailianlets.com^
 ||kuailianletsvpn.com^
@@ -10930,6 +10924,7 @@
 ||leafbasin.com^
 ||leap.se^
 ||learn-math.space^
+||learnatschool.study^
 ||learnbiologyquiz.win^
 ||learnbla.org^
 ||learnbridge.institute^
@@ -10960,7 +10955,6 @@
 ||leonoir.online^
 ||lerbix.xyz^
 ||les-vpn.com^
-||lesuo.top^
 ||letlab.online^
 ||lets-connect-kuailian.com^
 ||lets-go-connect.com^
@@ -11501,7 +11495,6 @@
 ||my1337jog.run^
 ||my52.my^
 ||myadg.ru^
-||myatris.sbs^
 ||myau-vpn.online^
 ||mycheapfqvpnlist.com^
 ||mycheapladderlist.com^
@@ -11838,7 +11831,6 @@
 ||novayjr9g.info^
 ||novproxy.com^
 ||nowcache.com^
-||nowgg.cfd^
 ||nowhiteflags.xyz^
 ||nowvpn.pro^
 ||noxcrow.net^
@@ -11938,6 +11930,7 @@
 ||omqpguha.com^
 ||onards.am^
 ||onconnect.info^
+||ondevicevpn.xyz^
 ||onecat.cloud^
 ||onecat01-ltya8xek.top^
 ||onecat02-03lkvnye.top^
@@ -12134,6 +12127,7 @@
 ||peer2profit.global^
 ||peer2profit.in^
 ||peets.pro^
+||peiqiangw.com^
 ||peiqianjc.com^
 ||pendrawer.com^
 ||penrepair.us^
@@ -12533,6 +12527,7 @@
 ||proxyrack.com^
 ||proxyrepublic.com^
 ||proxyrise.com^
+||proxyrooms.com^
 ||proxyroxy.net^
 ||proxys.io^
 ||proxysan.info^
@@ -14468,6 +14463,7 @@
 ||vpnid.lol^
 ||vpnifyapp.com^
 ||vpnifyultra.xyz^
+||vpnimus.com^
 ||vpnincloud.com^
 ||vpnindex.net^
 ||vpnindia.help^
@@ -14615,6 +14611,7 @@
 ||vpnunlimitedapp.com^
 ||vpnuse.com^
 ||vpnv.cc^
+||vpnv2ray.com^
 ||vpnv6.com^
 ||vpnventure.xyz^
 ||vpnvip.com^
